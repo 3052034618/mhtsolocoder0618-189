@@ -1,0 +1,1154 @@
+{
+  "users": [
+    {
+      "id": "user_001",
+      "phone": "13800000001",
+      "password": "123456",
+      "nickname": "旅行达人小王",
+      "avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=200&h=200&fit=crop",
+      "bio": "热爱旅行，喜欢体验不同城市的风土人情。做过3年房东，招待过来自全国各地的朋友。",
+      "realName": "王小明",
+      "idCard": "110101199001011234",
+      "idCardVerified": true,
+      "addressVerified": true,
+      "creditScore": 950,
+      "points": 2580,
+      "totalHostings": 28,
+      "totalStays": 15,
+      "reviewRating": 4.9,
+      "reviewCount": 28,
+      "createdAt": "2023-06-15T10:30:00Z"
+    },
+    {
+      "id": "user_002",
+      "phone": "13800000002",
+      "password": "123456",
+      "nickname": "设计师莉莉",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&h=200&fit=crop",
+      "bio": "室内设计师，喜欢把自己的房子布置得温馨舒适。欢迎来我的小屋！",
+      "realName": "李丽丽",
+      "idCard": "310101199203045678",
+      "idCardVerified": true,
+      "addressVerified": true,
+      "creditScore": 920,
+      "points": 1890,
+      "totalHostings": 35,
+      "totalStays": 8,
+      "reviewRating": 4.8,
+      "reviewCount": 35,
+      "createdAt": "2023-05-20T14:20:00Z"
+    },
+    {
+      "id": "user_003",
+      "phone": "13800000003",
+      "password": "123456",
+      "nickname": "背包客老张",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=200&fit=crop",
+      "bio": "资深背包客，环游中国200+城市。分享旅途故事，也愿意接待各地朋友。",
+      "idCardVerified": false,
+      "addressVerified": false,
+      "creditScore": 680,
+      "points": 320,
+      "totalHostings": 0,
+      "totalStays": 42,
+      "reviewRating": 4.3,
+      "reviewCount": 5,
+      "createdAt": "2024-01-10T09:15:00Z"
+    },
+    {
+      "id": "user_004",
+      "phone": "13800000004",
+      "password": "123456",
+      "nickname": "杭州小阿花",
+      "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&h=200&fit=crop",
+      "bio": "土生土长杭州人，在西湖边有个小院子。可以给你推荐最地道的杭州美食！",
+      "realName": "陈小花",
+      "idCardVerified": true,
+      "addressVerified": false,
+      "creditScore": 820,
+      "points": 960,
+      "totalHostings": 12,
+      "totalStays": 6,
+      "reviewRating": 4.7,
+      "reviewCount": 12,
+      "createdAt": "2023-09-05T16:45:00Z"
+    },
+    {
+      "id": "user_005",
+      "phone": "13800000005",
+      "password": "123456",
+      "nickname": "程序员阿杰",
+      "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&h=200&fit=crop",
+      "bio": "IT男，在成都有套闲置公寓。出差多，房子空着也是空着，分享给需要的朋友。",
+      "realName": "张杰",
+      "idCard": "510101198812129876",
+      "idCardVerified": true,
+      "addressVerified": true,
+      "creditScore": 890,
+      "points": 1450,
+      "totalHostings": 18,
+      "totalStays": 22,
+      "reviewRating": 4.6,
+      "reviewCount": 18,
+      "createdAt": "2023-07-22T11:00:00Z"
+    },
+    {
+      "id": "user_006",
+      "phone": "13800000006",
+      "password": "123456",
+      "nickname": "文艺青年小雪",
+      "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200&h=200&fit=crop",
+      "bio": "喜欢读书、画画、咖啡。北京南锣鼓巷有个文艺小窝，等你来发呆～",
+      "idCardVerified": false,
+      "addressVerified": false,
+      "creditScore": 720,
+      "points": 480,
+      "totalHostings": 5,
+      "totalStays": 12,
+      "reviewRating": 4.5,
+      "reviewCount": 5,
+      "createdAt": "2024-02-14T13:30:00Z"
+    },
+    {
+      "id": "user_007",
+      "phone": "13800000007",
+      "password": "123456",
+      "nickname": "海边民宿老板",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&h=200&fit=crop",
+      "bio": "厦门岛民，开了一家面朝大海的民宿。爱冲浪，爱海鲜，爱交朋友！",
+      "realName": "林海波",
+      "idCardVerified": true,
+      "addressVerified": true,
+      "creditScore": 910,
+      "points": 2100,
+      "totalHostings": 56,
+      "totalStays": 3,
+      "reviewRating": 4.9,
+      "reviewCount": 56,
+      "createdAt": "2023-03-08T08:00:00Z"
+    },
+    {
+      "id": "user_008",
+      "phone": "13800000008",
+      "password": "123456",
+      "nickname": "美食博主菲菲",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&h=200&fit=crop",
+      "bio": "吃遍天下美食，广州土著一枚。来广州找我，带你吃最正宗的早茶！",
+      "idCardVerified": true,
+      "addressVerified": true,
+      "creditScore": 870,
+      "points": 1760,
+      "totalHostings": 8,
+      "totalStays": 30,
+      "reviewRating": 4.7,
+      "reviewCount": 8,
+      "createdAt": "2023-11-20T19:20:00Z"
+    },
+    {
+      "id": "user_009",
+      "phone": "13800000009",
+      "password": "123456",
+      "nickname": "学生党小林",
+      "avatar": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=200&h=200&fit=crop",
+      "bio": "西安某大学在读研究生，学校附近有个合租房的空房间。价格实惠，欢迎来玩！",
+      "idCardVerified": false,
+      "addressVerified": false,
+      "creditScore": 650,
+      "points": 150,
+      "totalHostings": 3,
+      "totalStays": 7,
+      "reviewRating": 4.2,
+      "reviewCount": 3,
+      "createdAt": "2024-03-01T20:10:00Z"
+    },
+    {
+      "id": "user_010",
+      "phone": "13800000010",
+      "password": "123456",
+      "nickname": "摄影师老王",
+      "avatar": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=200&h=200&fit=crop",
+      "bio": "职业摄影师，在云南大理有个摄影工作室+民宿。可以免费教你拍照哦！",
+      "realName": "王建国",
+      "idCardVerified": true,
+      "addressVerified": true,
+      "creditScore": 935,
+      "points": 3200,
+      "totalHostings": 42,
+      "totalStays": 18,
+      "reviewRating": 4.9,
+      "reviewCount": 42,
+      "createdAt": "2023-04-12T15:40:00Z"
+    }
+  ],
+  "listings": [
+    {
+      "id": "listing_001",
+      "hostId": "user_001",
+      "title": "上海外滩景观公寓 俯瞰陆家嘴夜景",
+      "description": "位于上海市中心，紧邻外滩，步行5分钟即可到达外滩观景平台。房间宽敞明亮，落地窗可直接欣赏陆家嘴天际线和黄浦江景。周边配套齐全，地铁2号线、10号线步行3分钟。",
+      "type": "apartment",
+      "city": "上海",
+      "address": "上海市黄浦区南京东路100号",
+      "latitude": 31.2397,
+      "longitude": 121.4905,
+      "maxGuests": 4,
+      "bedrooms": 2,
+      "beds": 2,
+      "bathrooms": 1,
+      "images": [
+        "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&h=600&fit=crop"
+      ],
+      "coverImage": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1200&h=800&fit=crop",
+      "amenities": [
+        "WiFi",
+        "空调",
+        "洗衣机",
+        "厨房",
+        "电梯",
+        "停车位",
+        "热水器",
+        "电视"
+      ],
+      "rules": {
+        "checkInTime": "14:00",
+        "checkOutTime": "12:00",
+        "petsAllowed": false,
+        "smokingAllowed": false,
+        "additionalRules": "禁止举办派对，晚上10点后请保持安静"
+      },
+      "availableDates": [
+        {
+          "start": "2026-06-01",
+          "end": "2026-08-31"
+        },
+        {
+          "start": "2026-10-01",
+          "end": "2026-10-15"
+        }
+      ],
+      "blockedDates": [
+        "2026-07-01",
+        "2026-07-02",
+        "2026-07-03"
+      ],
+      "minNights": 2,
+      "maxNights": 30,
+      "rating": 4.9,
+      "reviewCount": 8,
+      "status": "published",
+      "createdAt": "2023-08-10T10:00:00Z"
+    },
+    {
+      "id": "listing_002",
+      "hostId": "user_002",
+      "title": "深圳南山北欧风精致一居室",
+      "description": "北欧简约风格装修，位于深圳南山区科技园附近，适合出差商务人士。步行5分钟到地铁1号线深大站。房间干净整洁，配备高品质家具和家电。",
+      "type": "apartment",
+      "city": "深圳",
+      "address": "深圳市南山区科技园科苑路88号",
+      "latitude": 22.5431,
+      "longitude": 113.9458,
+      "maxGuests": 2,
+      "bedrooms": 1,
+      "beds": 1,
+      "bathrooms": 1,
+      "images": [
+        "https://images.unsplash.com/photo-1484154218962-a197022b5858?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&h=600&fit=crop"
+      ],
+      "coverImage": "https://images.unsplash.com/photo-1484154218962-a197022b5858?w=1200&h=800&fit=crop",
+      "amenities": [
+        "WiFi",
+        "空调",
+        "洗衣机",
+        "厨房",
+        "电梯",
+        "热水器",
+        "电视",
+        "吹风机"
+      ],
+      "rules": {
+        "checkInTime": "15:00",
+        "checkOutTime": "11:00",
+        "petsAllowed": false,
+        "smokingAllowed": false
+      },
+      "availableDates": [
+        {
+          "start": "2026-06-01",
+          "end": "2026-12-31"
+        }
+      ],
+      "blockedDates": [],
+      "minNights": 1,
+      "maxNights": 60,
+      "rating": 4.8,
+      "reviewCount": 12,
+      "status": "published",
+      "createdAt": "2023-09-01T14:30:00Z"
+    },
+    {
+      "id": "listing_003",
+      "hostId": "user_004",
+      "title": "杭州西湖边中式庭院大床房",
+      "description": "距离西湖仅200米，传统中式四合院风格，青砖灰瓦，庭院深深。房间带独立卫浴，院子里有茶座，可以品茶赏景。体验地道老杭州生活。",
+      "type": "house",
+      "city": "杭州",
+      "address": "杭州市西湖区南山路128号",
+      "latitude": 30.2435,
+      "longitude": 120.1453,
+      "maxGuests": 3,
+      "bedrooms": 1,
+      "beds": 1,
+      "bathrooms": 1,
+      "images": [
+        "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1505691938895-1758d7feb511?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800&h=600&fit=crop"
+      ],
+      "coverImage": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=1200&h=800&fit=crop",
+      "amenities": [
+        "WiFi",
+        "空调",
+        "热水器",
+        "免费茶叶",
+        "庭院",
+        "吹风机"
+      ],
+      "rules": {
+        "checkInTime": "14:00",
+        "checkOutTime": "12:00",
+        "petsAllowed": true,
+        "smokingAllowed": false,
+        "additionalRules": "爱护老建筑，请勿在院内大声喧哗"
+      },
+      "availableDates": [
+        {
+          "start": "2026-06-01",
+          "end": "2026-07-15"
+        },
+        {
+          "start": "2026-08-16",
+          "end": "2026-11-30"
+        }
+      ],
+      "blockedDates": [
+        "2026-10-01",
+        "2026-10-02",
+        "2026-10-03",
+        "2026-10-04",
+        "2026-10-05"
+      ],
+      "minNights": 1,
+      "maxNights": 14,
+      "rating": 4.7,
+      "reviewCount": 6,
+      "status": "published",
+      "createdAt": "2023-10-15T09:20:00Z"
+    },
+    {
+      "id": "listing_004",
+      "hostId": "user_005",
+      "title": "成都春熙路现代公寓 近太古里",
+      "description": "位于成都最繁华的春熙路商圈，步行3分钟到太古里、IFS。楼下就是地铁站，去哪里都方便。房间装修现代简约，配备投影仪，晚上可以看大片。",
+      "type": "apartment",
+      "city": "成都",
+      "address": "成都市锦江区春熙路东段1号",
+      "latitude": 30.6571,
+      "longitude": 104.0805,
+      "maxGuests": 3,
+      "bedrooms": 1,
+      "beds": 1,
+      "bathrooms": 1,
+      "images": [
+        "https://images.unsplash.com/photo-1502672023488-70e25813eb80?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1484154218962-a197022b5858?w=800&h=600&fit=crop"
+      ],
+      "coverImage": "https://images.unsplash.com/photo-1502672023488-70e25813eb80?w=1200&h=800&fit=crop",
+      "amenities": [
+        "WiFi",
+        "空调",
+        "洗衣机",
+        "厨房",
+        "电梯",
+        "投影仪",
+        "热水器",
+        "电视"
+      ],
+      "rules": {
+        "checkInTime": "15:00",
+        "checkOutTime": "12:00",
+        "petsAllowed": false,
+        "smokingAllowed": true
+      },
+      "availableDates": [
+        {
+          "start": "2026-06-01",
+          "end": "2026-12-31"
+        }
+      ],
+      "blockedDates": [
+        "2026-08-10",
+        "2026-08-11",
+        "2026-08-12"
+      ],
+      "minNights": 1,
+      "maxNights": 30,
+      "rating": 4.6,
+      "reviewCount": 9,
+      "status": "published",
+      "createdAt": "2023-08-28T16:00:00Z"
+    },
+    {
+      "id": "listing_005",
+      "hostId": "user_007",
+      "title": "厦门曾厝垵海边独栋小别墅",
+      "description": "距离海边沙滩仅50米，推开窗就能看到大海！独栋小别墅带独立院子，院子里可以烧烤、看星星。曾厝垵文艺渔村，周边美食超多。",
+      "type": "house",
+      "city": "厦门",
+      "address": "厦门市思明区曾厝垵社268号",
+      "latitude": 24.4368,
+      "longitude": 118.0899,
+      "maxGuests": 6,
+      "bedrooms": 3,
+      "beds": 3,
+      "bathrooms": 2,
+      "images": [
+        "https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&h=600&fit=crop"
+      ],
+      "coverImage": "https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?w=1200&h=800&fit=crop",
+      "amenities": [
+        "WiFi",
+        "空调",
+        "洗衣机",
+        "厨房",
+        "庭院",
+        "烧烤设备",
+        "热水器",
+        "电视",
+        "停车位"
+      ],
+      "rules": {
+        "checkInTime": "14:00",
+        "checkOutTime": "11:00",
+        "petsAllowed": true,
+        "smokingAllowed": false,
+        "additionalRules": "院子烧烤后请清理干净，请勿在室内喧哗"
+      },
+      "availableDates": [
+        {
+          "start": "2026-06-01",
+          "end": "2026-06-30"
+        },
+        {
+          "start": "2026-09-01",
+          "end": "2026-11-30"
+        }
+      ],
+      "blockedDates": [
+        "2026-10-01",
+        "2026-10-02",
+        "2026-10-03",
+        "2026-10-04"
+      ],
+      "minNights": 2,
+      "maxNights": 14,
+      "rating": 4.9,
+      "reviewCount": 18,
+      "status": "published",
+      "createdAt": "2023-05-10T08:30:00Z"
+    },
+    {
+      "id": "listing_006",
+      "hostId": "user_006",
+      "title": "北京南锣鼓巷胡同文艺小屋",
+      "description": "地道北京胡同里的文艺小窝，保留老北京特色的同时加入了现代设计元素。距离南锣鼓巷地铁站步行3分钟，后海、鼓楼都在步行范围内。",
+      "type": "room",
+      "city": "北京",
+      "address": "北京市东城区南锣鼓巷56号",
+      "latitude": 39.9373,
+      "longitude": 116.4031,
+      "maxGuests": 2,
+      "bedrooms": 1,
+      "beds": 1,
+      "bathrooms": 1,
+      "images": [
+        "https://images.unsplash.com/photo-1505691938895-1758d7feb511?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=800&h=600&fit=crop"
+      ],
+      "coverImage": "https://images.unsplash.com/photo-1505691938895-1758d7feb511?w=1200&h=800&fit=crop",
+      "amenities": [
+        "WiFi",
+        "空调",
+        "热水器",
+        "吹风机",
+        "暖气"
+      ],
+      "rules": {
+        "checkInTime": "14:00",
+        "checkOutTime": "12:00",
+        "petsAllowed": false,
+        "smokingAllowed": false,
+        "additionalRules": "胡同老房子，请爱护家具设施，保持安静"
+      },
+      "availableDates": [
+        {
+          "start": "2026-06-01",
+          "end": "2026-07-31"
+        },
+        {
+          "start": "2026-09-01",
+          "end": "2026-12-31"
+        }
+      ],
+      "blockedDates": [],
+      "minNights": 1,
+      "maxNights": 10,
+      "rating": 4.5,
+      "reviewCount": 3,
+      "status": "published",
+      "createdAt": "2024-03-01T11:00:00Z"
+    },
+    {
+      "id": "listing_007",
+      "hostId": "user_009",
+      "title": "西安大学城合租次卧 性价比之选",
+      "description": "位于西安长安区大学城，四居室合租房的次卧。室友都是在校研究生，人都很nice。适合学生党或预算有限的旅行者。公共区域有厨房、客厅、洗衣机。",
+      "type": "room",
+      "city": "西安",
+      "address": "西安市长安区学府大街1号",
+      "latitude": 34.1452,
+      "longitude": 108.9398,
+      "maxGuests": 1,
+      "bedrooms": 1,
+      "beds": 1,
+      "bathrooms": 1,
+      "images": [
+        "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=800&h=600&fit=crop"
+      ],
+      "coverImage": "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=1200&h=800&fit=crop",
+      "amenities": [
+        "WiFi",
+        "空调",
+        "洗衣机",
+        "厨房",
+        "热水器"
+      ],
+      "rules": {
+        "checkInTime": "18:00",
+        "checkOutTime": "10:00",
+        "petsAllowed": false,
+        "smokingAllowed": false,
+        "additionalRules": "请保持公共区域整洁，晚上11点后请勿大声说话"
+      },
+      "availableDates": [
+        {
+          "start": "2026-06-01",
+          "end": "2026-12-31"
+        }
+      ],
+      "blockedDates": [
+        "2026-06-20",
+        "2026-06-21",
+        "2026-06-22"
+      ],
+      "minNights": 1,
+      "maxNights": 30,
+      "rating": 4.2,
+      "reviewCount": 3,
+      "status": "published",
+      "createdAt": "2024-04-01T19:30:00Z"
+    },
+    {
+      "id": "listing_008",
+      "hostId": "user_010",
+      "title": "大理洱海边摄影主题民宿",
+      "description": "面朝洱海，春暖花开！我的民宿是摄影主题，每个房间都有不同的摄影风格装饰。顶楼有观景台，可以看日出日落。我本人是摄影师，可以免费帮你拍照！提供接机服务。",
+      "type": "house",
+      "city": "大理",
+      "address": "大理市大理镇才村码头168号",
+      "latitude": 25.6939,
+      "longitude": 100.1553,
+      "maxGuests": 8,
+      "bedrooms": 4,
+      "beds": 4,
+      "bathrooms": 3,
+      "images": [
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1600573472550-8090b5e0745e?w=800&h=600&fit=crop"
+      ],
+      "coverImage": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&h=800&fit=crop",
+      "amenities": [
+        "WiFi",
+        "空调",
+        "洗衣机",
+        "厨房",
+        "观景台",
+        "停车场",
+        "热水器",
+        "接机服务",
+        "烧烤设备"
+      ],
+      "rules": {
+        "checkInTime": "14:00",
+        "checkOutTime": "12:00",
+        "petsAllowed": true,
+        "smokingAllowed": false,
+        "additionalRules": "可以提供环洱海旅拍服务，需要提前预约"
+      },
+      "availableDates": [
+        {
+          "start": "2026-06-01",
+          "end": "2026-06-30"
+        },
+        {
+          "start": "2026-09-01",
+          "end": "2026-11-30"
+        }
+      ],
+      "blockedDates": [
+        "2026-07-15",
+        "2026-07-16",
+        "2026-07-17",
+        "2026-07-18",
+        "2026-07-19",
+        "2026-07-20"
+      ],
+      "minNights": 2,
+      "maxNights": 30,
+      "rating": 4.9,
+      "reviewCount": 25,
+      "status": "published",
+      "createdAt": "2023-06-20T10:15:00Z"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "booking_001",
+      "listingId": "listing_001",
+      "guestId": "user_003",
+      "hostId": "user_001",
+      "checkIn": "2026-07-10",
+      "checkOut": "2026-07-13",
+      "guests": 2,
+      "message": "打算和朋友去上海玩，想体验一下外滩的夜景，房子看起来很棒！",
+      "status": "accepted",
+      "createdAt": "2026-06-05T10:20:00Z"
+    },
+    {
+      "id": "booking_002",
+      "listingId": "listing_003",
+      "guestId": "user_005",
+      "hostId": "user_004",
+      "checkIn": "2026-06-25",
+      "checkOut": "2026-06-28",
+      "guests": 2,
+      "message": "周末带家人去杭州玩，很喜欢你家的庭院风格！",
+      "status": "completed",
+      "createdAt": "2026-06-10T15:30:00Z"
+    },
+    {
+      "id": "booking_003",
+      "listingId": "listing_005",
+      "guestId": "user_008",
+      "hostId": "user_007",
+      "checkIn": "2026-07-20",
+      "checkOut": "2026-07-25",
+      "guests": 4,
+      "message": "和闺蜜们去厦门海边度假，看到你家离海超近，想住你们家！我们4个人，都是女生。",
+      "status": "pending",
+      "createdAt": "2026-06-15T09:10:00Z"
+    },
+    {
+      "id": "booking_004",
+      "listingId": "listing_008",
+      "guestId": "user_002",
+      "hostId": "user_010",
+      "checkIn": "2026-08-05",
+      "checkOut": "2026-08-10",
+      "guests": 2,
+      "message": "想去大理放松一下，听说你家还可以帮忙拍照？太期待了！",
+      "status": "accepted",
+      "createdAt": "2026-06-08T14:45:00Z"
+    },
+    {
+      "id": "booking_005",
+      "listingId": "listing_004",
+      "guestId": "user_006",
+      "hostId": "user_005",
+      "checkIn": "2026-07-01",
+      "checkOut": "2026-07-03",
+      "guests": 1,
+      "message": "去成都出差，需要一个安静的地方住，看起来你家挺合适的。",
+      "status": "rejected",
+      "rejectReason": "不好意思那几天我自己要住，下次欢迎再来~",
+      "createdAt": "2026-06-12T11:00:00Z"
+    },
+    {
+      "id": "booking_006",
+      "listingId": "listing_002",
+      "guestId": "user_001",
+      "hostId": "user_002",
+      "checkIn": "2026-06-30",
+      "checkOut": "2026-07-02",
+      "guests": 2,
+      "message": "去深圳出差两天，想找个干净舒适的地方，你的北欧风房间正是我喜欢的！",
+      "status": "completed",
+      "createdAt": "2026-06-20T16:20:00Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "review_001",
+      "bookingId": "booking_002",
+      "fromUserId": "user_005",
+      "toUserId": "user_004",
+      "listingId": "listing_003",
+      "rating": 5,
+      "cleanliness": 5,
+      "accuracy": 5,
+      "communication": 5,
+      "location": 5,
+      "comment": "太棒了！小院子真的很有感觉，距离西湖超级近，走路几分钟就到。房东小姐姐人特别好，还给我们推荐了好多本地好吃的馆子。下次来杭州还会再来！",
+      "images": [
+        "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&h=400&fit=crop"
+      ],
+      "createdAt": "2026-06-29T10:00:00Z"
+    },
+    {
+      "id": "review_002",
+      "bookingId": "booking_002",
+      "fromUserId": "user_004",
+      "toUserId": "user_005",
+      "rating": 5,
+      "comment": "一家人都特别有礼貌，走的时候把房间收拾得干干净净，非常好的房客，欢迎下次再来！",
+      "images": [],
+      "createdAt": "2026-06-29T11:30:00Z"
+    },
+    {
+      "id": "review_003",
+      "bookingId": "booking_006",
+      "fromUserId": "user_001",
+      "toUserId": "user_002",
+      "listingId": "listing_002",
+      "rating": 5,
+      "cleanliness": 5,
+      "accuracy": 5,
+      "communication": 4,
+      "location": 5,
+      "comment": "房间和照片一模一样，北欧风装修很有品味，干净整洁。地理位置也很好，离地铁站很近，去科技园上班超方便。房东沟通也很顺畅，推荐！",
+      "images": [],
+      "createdAt": "2026-07-03T09:15:00Z"
+    },
+    {
+      "id": "review_004",
+      "bookingId": "booking_006",
+      "fromUserId": "user_002",
+      "toUserId": "user_001",
+      "rating": 5,
+      "comment": "非常nice的房客，准时入住准时退房，把房间维护得很好。下次来深圳欢迎再来住！",
+      "images": [],
+      "createdAt": "2026-07-03T10:00:00Z"
+    },
+    {
+      "id": "review_005",
+      "bookingId": "booking_001",
+      "fromUserId": "user_003",
+      "toUserId": "user_001",
+      "listingId": "listing_001",
+      "rating": 5,
+      "cleanliness": 5,
+      "accuracy": 5,
+      "communication": 5,
+      "location": 5,
+      "comment": "外滩夜景真的绝了！落地窗看陆家嘴三件套太震撼了。房间很宽敞，4个人住完全没问题。地段没得说，去哪里都方便。强烈推荐！",
+      "images": [
+        "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=600&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=600&h=400&fit=crop"
+      ],
+      "reply": "谢谢喜欢！上海欢迎你再来~",
+      "createdAt": "2026-07-14T14:20:00Z"
+    },
+    {
+      "id": "review_006",
+      "bookingId": "booking_001",
+      "fromUserId": "user_001",
+      "toUserId": "user_003",
+      "rating": 4,
+      "comment": "房客人不错，就是稍微有点晚退房，不过整体还是很愉快的一次体验。",
+      "images": [],
+      "createdAt": "2026-07-14T15:00:00Z"
+    },
+    {
+      "id": "review_007",
+      "bookingId": "booking_004",
+      "fromUserId": "user_002",
+      "toUserId": "user_010",
+      "listingId": "listing_008",
+      "rating": 5,
+      "cleanliness": 5,
+      "accuracy": 5,
+      "communication": 5,
+      "location": 5,
+      "comment": "大理之行最美好的回忆！王哥人太好了，不仅接机送机，还免费帮我们拍了好多照片，技术真的一流！民宿就在洱海边，早上起来看日出太美了。下次来大理一定还住这里！",
+      "images": [
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&h=400&fit=crop"
+      ],
+      "createdAt": "2026-08-11T08:30:00Z"
+    },
+    {
+      "id": "review_008",
+      "bookingId": "booking_004",
+      "fromUserId": "user_010",
+      "toUserId": "user_002",
+      "rating": 5,
+      "comment": "莉莉是个超有品味的姑娘，和我们聊了好多设计相关的话题，太投缘了！拍照也很上镜哈哈，欢迎下次再来大理玩！",
+      "images": [],
+      "createdAt": "2026-08-11T09:00:00Z"
+    },
+    {
+      "id": "review_009",
+      "bookingId": "",
+      "fromUserId": "user_008",
+      "toUserId": "user_007",
+      "listingId": "listing_005",
+      "rating": 5,
+      "cleanliness": 5,
+      "accuracy": 5,
+      "communication": 5,
+      "location": 5,
+      "comment": "厦门之行住林老板家太开心了！真的推开门就是海，院子里晚上吹着海风吃烧烤，太惬意了。林老板还给我们推荐了好多本地人去的海鲜馆子，好吃不贵！",
+      "images": [
+        "https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?w=600&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&h=400&fit=crop"
+      ],
+      "reply": "哈哈你们几个小姑娘也太能吃了！欢迎下次再来~",
+      "createdAt": "2026-05-20T18:45:00Z"
+    },
+    {
+      "id": "review_010",
+      "bookingId": "",
+      "fromUserId": "user_007",
+      "toUserId": "user_008",
+      "rating": 5,
+      "comment": "菲菲性格超好，几个小姑娘叽叽喳喳的特别热闹，院子里的笑声都飘到海边去了。下次来厦门记得找我！",
+      "images": [],
+      "createdAt": "2026-05-20T19:30:00Z"
+    },
+    {
+      "id": "review_011",
+      "bookingId": "",
+      "fromUserId": "user_003",
+      "toUserId": "user_009",
+      "listingId": "listing_007",
+      "rating": 4,
+      "cleanliness": 4,
+      "accuracy": 4,
+      "communication": 5,
+      "location": 3,
+      "comment": "学生合租，价格确实很实惠，室友们也都很友好。就是位置稍微有点偏，去市区景点得坐挺久的公交。不过预算有限的话还是很推荐的！",
+      "images": [],
+      "createdAt": "2026-05-10T20:00:00Z"
+    },
+    {
+      "id": "review_012",
+      "bookingId": "",
+      "fromUserId": "user_006",
+      "toUserId": "user_006",
+      "listingId": "listing_006",
+      "rating": 5,
+      "cleanliness": 5,
+      "accuracy": 5,
+      "communication": 5,
+      "location": 5,
+      "comment": "胡同小屋超有感觉！离南锣鼓巷地铁站超近，去后海、什刹海都是步行距离。房间布置得很文艺，小雪人也特别好，给我推荐了好多小众景点。北京之行完美！",
+      "images": [
+        "https://images.unsplash.com/photo-1505691938895-1758d7feb511?w=600&h=400&fit=crop"
+      ],
+      "createdAt": "2026-04-18T12:10:00Z"
+    }
+  ],
+  "posts": [
+    {
+      "id": "post_001",
+      "authorId": "user_003",
+      "title": "一个人背包游遍中国200城的经验分享（干货满满）",
+      "category": "旅行攻略",
+      "content": "大家好，我是背包客老张，三年时间走过了中国200多个城市。今天想和大家分享一下我的一些心得体会：\n\n1. **住宿省钱技巧**：沙发客+青旅+民宿搭配，能省不少钱。有些房东人特别好，还会免费带你玩。\n\n2. **交通省钱技巧**：火车硬座其实没那么可怕，能看到很多风景。提前21天买机票往往有惊喜价。\n\n3. **吃饭省钱技巧**：别去景区吃！多问问本地人去哪吃，又便宜又地道。\n\n4. **安全问题**：女生一个人的话晚上尽量别出门，住正规的地方。可以把自己的行程告诉家人朋友。\n\n大家还有什么问题可以在评论区问我～",
+      "images": [
+        "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&h=500&fit=crop",
+        "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=800&h=500&fit=crop"
+      ],
+      "likeCount": 328,
+      "commentCount": 5,
+      "viewCount": 2456,
+      "liked": false,
+      "favorited": false,
+      "createdAt": "2026-06-01T09:30:00Z"
+    },
+    {
+      "id": "post_002",
+      "authorId": "user_008",
+      "title": "广州早茶攻略！本地人带你吃最正宗的7家茶楼",
+      "category": "美食推荐",
+      "content": "作为一个土生土长的广州人，身边朋友来广州都问我去哪吃早茶。今天给大家整理了我私藏的7家茶楼，绝对不会踩雷！\n\n1. **点都德**：连锁品牌，出品稳定，虾饺烧卖都很赞\n2. **陶陶居**：百年老字号，环境古色古香\n3. **莲香楼**：传统老广最爱，莲蓉包是一绝\n4. **广州酒家**：食神级别的存在，文昌鸡必点\n5. **泮溪酒家**：园林式茶楼，环境优雅\n6. **北园酒家**：早茶排队王，红米肠太好吃了\n7. **银灯食府**：本地人推荐，性价比超高\n\n还有什么想知道的广州美食，评论区问我！",
+      "images": [
+        "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=800&h=500&fit=crop",
+        "https://images.unsplash.com/photo-1496116218417-1a781b1c416c?w=800&h=500&fit=crop"
+      ],
+      "likeCount": 512,
+      "commentCount": 3,
+      "viewCount": 3890,
+      "liked": false,
+      "favorited": false,
+      "createdAt": "2026-06-05T11:20:00Z"
+    },
+    {
+      "id": "post_003",
+      "authorId": "user_010",
+      "title": "大理洱海旅拍攻略｜这8个机位拍出绝美大片",
+      "category": "摄影技巧",
+      "content": "大家好，我是在大理做摄影师的老王。很多朋友来大理都想拍美美的照片，但不知道去哪拍。今天给大家分享8个我私藏的洱海边绝美机位！\n\n1. **才村码头**：日出最佳拍摄点\n2. **海舌公园**：洱海最浪漫的角落\n3. **喜洲古镇**：白族建筑+稻田\n4. **双廊古镇**：海景咖啡厅\n5. **小普陀**：海鸥季节超美\n6. **环海西路**：公路大片\n7. **海西水站**：废弃建筑的浪漫\n8. **兴盛大桥**：欧式风情\n\n有拍照需求的朋友也可以找我哦～",
+      "images": [
+        "https://images.unsplash.com/photo-1528127269322-539801943592?w=800&h=500&fit=crop",
+        "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&h=500&fit=crop"
+      ],
+      "likeCount": 445,
+      "commentCount": 4,
+      "viewCount": 3120,
+      "liked": false,
+      "favorited": false,
+      "createdAt": "2026-06-10T15:45:00Z"
+    },
+    {
+      "id": "post_004",
+      "authorId": "user_002",
+      "title": "做民宿房东一年，我学到了什么？",
+      "category": "房东分享",
+      "content": "不知不觉做民宿房东已经一年了，从最开始什么都不懂，到现在有了自己的小小心得。今天和大家分享一下～\n\n**1. 装修风格很重要**\n我是做室内设计的，所以这点对我来说是优势。北欧简约风是最受欢迎的，拍照也好看。\n\n**2. 卫生是底线**\n再好看的房子，卫生不好一切都是白搭。我每次都请专业保洁来打扫。\n\n**3. 沟通要及时**\n房客发消息最好10分钟内回复，有问题提前沟通能避免很多误会。\n\n**4. 小细节加分**\n准备一些小零食、茶包、当地旅游地图，这些小细节能让房客好感度大增。\n\n大家有什么房东经验也欢迎评论区交流！",
+      "images": [
+        "https://images.unsplash.com/photo-1484154218962-a197022b5858?w=800&h=500&fit=crop"
+      ],
+      "likeCount": 189,
+      "commentCount": 6,
+      "viewCount": 1567,
+      "liked": false,
+      "favorited": false,
+      "createdAt": "2026-06-12T20:00:00Z"
+    },
+    {
+      "id": "post_005",
+      "authorId": "user_001",
+      "title": "第一次做沙发客需要注意什么？新人必看指南",
+      "category": "新手入门",
+      "content": "最近看到很多新人朋友问第一次做沙发客需要注意什么，作为一个招待过28位房客的房东，来给大家一些实用建议：\n\n**给房客的建议：**\n- 完善个人资料，多放几张真实照片\n- 发申请时要真诚，介绍一下自己\n- 遵守房东的规则，保持干净整洁\n- 可以带个小礼物或者请房东吃顿饭\n\n**给房东的建议：**\n- 核实房客身份，看看评价\n- 提前沟通好入住时间和注意事项\n- 准备好干净的床单被褥\n- 介绍一下周边环境\n\n有什么问题欢迎评论区提问，我都会一一回复的！",
+      "images": [
+        "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&h=500&fit=crop"
+      ],
+      "likeCount": 267,
+      "commentCount": 2,
+      "viewCount": 2100,
+      "liked": false,
+      "favorited": false,
+      "createdAt": "2026-06-14T14:10:00Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": "comment_001",
+      "postId": "post_001",
+      "authorId": "user_005",
+      "content": "太实用了！老张我也是背包客，你说的这些我深有同感。请问下女生一个人出行住民宿安全吗？",
+      "likes": 24,
+      "createdAt": "2026-06-01T10:30:00Z"
+    },
+    {
+      "id": "comment_002",
+      "postId": "post_001",
+      "authorId": "user_003",
+      "content": "@u5 其实正规的民宿挺安全的，我一般会先看看评价和信用分。不过最好还是告诉家人朋友你的行程。",
+      "parentCommentId": "comment_001",
+      "likes": 18,
+      "createdAt": "2026-06-01T11:00:00Z"
+    },
+    {
+      "id": "comment_003",
+      "postId": "post_001",
+      "authorId": "user_008",
+      "content": "200城也太厉害了吧！我才走了20多个城市，向你学习！",
+      "likes": 12,
+      "createdAt": "2026-06-01T14:20:00Z"
+    },
+    {
+      "id": "comment_004",
+      "postId": "post_002",
+      "authorId": "user_006",
+      "content": "上次去广州只吃了点都德，下次要试试其他几家！银灯食府在哪里啊？",
+      "likes": 8,
+      "createdAt": "2026-06-05T12:30:00Z"
+    },
+    {
+      "id": "comment_005",
+      "postId": "post_002",
+      "authorId": "user_008",
+      "content": "@u6 在海珠广场那边，地铁6号线一德路站出来走几分钟就到了，记得要早去不然要排队！",
+      "parentCommentId": "comment_004",
+      "likes": 15,
+      "createdAt": "2026-06-05T13:00:00Z"
+    },
+    {
+      "id": "comment_006",
+      "postId": "post_003",
+      "authorId": "user_007",
+      "content": "老王拍得真好看！下次去大理一定找你拍一组！",
+      "likes": 30,
+      "createdAt": "2026-06-10T16:00:00Z"
+    },
+    {
+      "id": "comment_007",
+      "postId": "post_004",
+      "authorId": "user_001",
+      "content": "莉莉说得太对了！沟通真的很重要，我有好几次就是因为没提前沟通好产生了小误会。",
+      "likes": 20,
+      "createdAt": "2026-06-12T21:00:00Z"
+    },
+    {
+      "id": "comment_008",
+      "postId": "post_004",
+      "authorId": "user_004",
+      "content": "请问大家一般是请专业保洁还是自己打扫？我自己总觉得打扫不干净。",
+      "likes": 6,
+      "createdAt": "2026-06-13T09:15:00Z"
+    }
+  ],
+  "conversations": [
+    {
+      "id": "conv_001",
+      "participantIds": [
+        "user_001",
+        "user_002"
+      ],
+      "unreadCount": 2,
+      "bookingId": "booking_006",
+      "updatedAt": "2026-06-21T10:30:00Z"
+    },
+    {
+      "id": "conv_002",
+      "participantIds": [
+        "user_007",
+        "user_008"
+      ],
+      "unreadCount": 0,
+      "bookingId": "booking_003",
+      "updatedAt": "2026-06-16T15:20:00Z"
+    },
+    {
+      "id": "conv_003",
+      "participantIds": [
+        "user_003",
+        "user_010"
+      ],
+      "unreadCount": 1,
+      "updatedAt": "2026-06-18T08:45:00Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg_001",
+      "conversationId": "conv_001",
+      "senderId": "user_001",
+      "content": "你好，我已申请6月30日-7月2日入住你的深圳公寓，请问可以确认一下吗？",
+      "type": "text",
+      "read": true,
+      "createdAt": "2026-06-20T16:25:00Z"
+    },
+    {
+      "id": "msg_002",
+      "conversationId": "conv_001",
+      "senderId": "user_002",
+      "content": "你好呀！看到你的申请了，没有问题，已经确认通过了～",
+      "type": "text",
+      "read": true,
+      "createdAt": "2026-06-20T16:40:00Z"
+    },
+    {
+      "id": "msg_003",
+      "conversationId": "conv_001",
+      "senderId": "user_001",
+      "content": "太好了！请问入住的时候需要带什么证件吗？",
+      "type": "text",
+      "read": true,
+      "createdAt": "2026-06-20T17:00:00Z"
+    },
+    {
+      "id": "msg_004",
+      "conversationId": "conv_001",
+      "senderId": "user_002",
+      "content": "带身份证就可以啦。我给你发一下门禁密码和WiFi密码：门禁1234#，WiFi密码是shenzhen888",
+      "type": "text",
+      "read": false,
+      "createdAt": "2026-06-21T10:30:00Z"
+    },
+    {
+      "id": "msg_005",
+      "conversationId": "conv_002",
+      "senderId": "user_008",
+      "content": "老板好！我和闺蜜们4人申请了7月20-25日住你家，请问可以带宠物吗？我们有一只小泰迪很乖的",
+      "type": "text",
+      "read": true,
+      "createdAt": "2026-06-15T09:15:00Z"
+    },
+    {
+      "id": "msg_006",
+      "conversationId": "conv_002",
+      "senderId": "user_007",
+      "content": "可以带的！我家也养了一只金毛，正好可以一起玩哈哈。你们的申请我已经确认了，到时候见！",
+      "type": "text",
+      "read": true,
+      "createdAt": "2026-06-15T10:00:00Z"
+    },
+    {
+      "id": "msg_007",
+      "conversationId": "conv_002",
+      "senderId": "user_008",
+      "content": "太棒了！期待见到你和金毛~ 对了附近有什么推荐的海鲜大排档吗？",
+      "type": "text",
+      "read": true,
+      "createdAt": "2026-06-16T15:00:00Z"
+    },
+    {
+      "id": "msg_008",
+      "conversationId": "conv_002",
+      "senderId": "user_007",
+      "content": "必须有啊！我家附近有个阿明海鲜大排档超好吃，本地人常去。你们到了我带你们去！",
+      "type": "text",
+      "read": true,
+      "createdAt": "2026-06-16T15:20:00Z"
+    },
+    {
+      "id": "msg_009",
+      "conversationId": "conv_003",
+      "senderId": "user_010",
+      "content": "老张你好！看到你在帖子里说环游中国200城，太厉害了！我也是做摄影的，想问问你哪些地方最出片？",
+      "type": "text",
+      "read": false,
+      "createdAt": "2026-06-18T08:45:00Z"
+    }
+  ]
+}
